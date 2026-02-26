@@ -1,0 +1,22 @@
+; hledger journal file
+; 格式: 日期 [可选编码] 描述; 标签
+;     账户A         金额
+;     账户B         -金额
+
+; 2026年1月
+2026-01-01 初始余额
+    assets:cash:wallet      ¥1000
+    equity:opening balances
+
+2026-01-05 午餐
+    expenses:food:lunch     ¥25
+    assets:cash:wallet
+
+2026-01-10 工资
+    income:salary           ¥5000
+    assets:bank:checking
+
+; 2026年2月
+2026-02-01 房租
+    expenses:housing:rent   ¥1500
+    assets:bank:checking
